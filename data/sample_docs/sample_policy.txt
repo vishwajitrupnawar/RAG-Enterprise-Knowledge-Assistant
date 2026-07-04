@@ -1,0 +1,17 @@
+Acme Corp Internal Policy Handbook (Sample)
+
+Refund Policy
+Enterprise clients are eligible for a full refund within 30 days of purchase
+if the product has not been deployed to production. After deployment, refunds
+are prorated based on unused contract months, subject to approval from the
+account management team.
+
+Data Retention Policy
+Customer data is retained for 90 days after contract termination, after which
+it is permanently deleted from all production and backup systems. Enterprise
+clients may request an extended retention period of up to 12 months in writing.
+
+Support SLA
+Enterprise tier clients receive a 4-hour first-response SLA for critical
+incidents (Severity 1) and a 1-business-day response for non-critical issues.
+Support is available Monday through Friday, 9 AM to 6 PM IST.
